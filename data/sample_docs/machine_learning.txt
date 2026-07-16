@@ -1,0 +1,33 @@
+Machine Learning Fundamentals
+
+Machine Learning (ML) is a subset of AI that allows computers to learn patterns
+from data without being explicitly programmed for every rule. Instead of writing
+step-by-step instructions, we give the model examples and let it find patterns
+on its own.
+
+There are three main types of machine learning:
+
+1. Supervised Learning
+   The model is trained on labeled data, meaning each training example has a
+   known correct answer. Examples include predicting house prices (regression)
+   or classifying emails as spam or not spam (classification).
+
+2. Unsupervised Learning
+   The model is given data without labels and must find structure on its own.
+   Common techniques include clustering (grouping similar data points) and
+   dimensionality reduction (simplifying data while keeping important
+   information).
+
+3. Reinforcement Learning
+   An agent learns by interacting with an environment and receiving rewards
+   or penalties for its actions. This approach is commonly used in robotics
+   and game-playing AI.
+
+Common algorithms in classical ML include linear regression, decision trees,
+random forests, and support vector machines. Model performance is usually
+evaluated using metrics such as accuracy, precision, recall, and F1-score,
+depending on the type of problem being solved.
+
+Overfitting is a common challenge in ML, where a model performs well on
+training data but poorly on new, unseen data. Techniques like cross-validation,
+regularization, and using more training data help reduce overfitting.

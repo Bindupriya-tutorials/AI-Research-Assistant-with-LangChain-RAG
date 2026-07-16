@@ -1,0 +1,24 @@
+Introduction to Artificial Intelligence
+
+Artificial Intelligence (AI) is the field of computer science focused on building
+systems that can perform tasks which normally require human intelligence. These
+tasks include understanding natural language, recognizing patterns in images,
+making decisions, and solving problems.
+
+AI can be broadly divided into two categories:
+1. Narrow AI - systems designed to perform a single task very well, such as
+   spam filtering, voice assistants, or recommendation engines.
+2. General AI - a theoretical form of AI that would be able to perform any
+   intellectual task a human can do. General AI does not exist yet.
+
+Common subfields of AI include:
+- Machine Learning: algorithms that improve automatically through experience.
+- Natural Language Processing (NLP): enabling computers to understand and
+  generate human language.
+- Computer Vision: enabling computers to interpret visual information.
+- Robotics: combining AI with physical machines to interact with the world.
+
+AI systems are typically trained on large amounts of data. The quality and
+quantity of this data has a big impact on how well the system performs.
+Ethical concerns around AI include bias in training data, job displacement,
+privacy, and the need for transparency in how AI systems make decisions.

@@ -1,0 +1,21 @@
+# Environment variables
+.env
+
+# Vector store cache
+vector_store/
+*.faiss
+*.pkl
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
